@@ -189,3 +189,4 @@ Produção: `docker compose up --build` (Postgres com pgvector disponível; http
 ---
 
 [LinkedIn](https://www.linkedin.com/in/luiza-miller)
+
